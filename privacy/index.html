@@ -63,8 +63,13 @@
 <p>Connessioni cifrate HTTPS; token cifrati con AES-256-GCM e chiave conservata separatamente dal database; password con hash scrypt; cookie di sessione httpOnly; limiti ai tentativi di accesso; separazione rigorosa dei dati tra utenti.</p>
 
 <h2>9. Cookie</h2>
-<p>Il servizio usa solo cookie tecnici necessari: il cookie di sessione per tenerti connesso e cookie temporanei di sicurezza durante il collegamento degli account. Nessun cookie di analisi o pubblicità, per questo non è richiesto un banner di consenso. Il sito matricegrezza.it non usa cookie.</p>
-
+<p>Il sito matricegrezza.it non usa cookie e non carica risorse da terzi: anche i caratteri tipografici sono serviti dal nostro sito, non da Google Fonts.</p>
+<p>Il servizio usa solo <b>cookie tecnici</b>, necessari a fornire ciò che chiedi, per i quali non serve il consenso (art. 122 Codice privacy; Linee guida del Garante del 10 giugno 2021):</p>
+<ul>
+<li><code>mgs_session</code>: ti tiene connesso; durata 30 giorni o fino all'uscita;</li>
+<li><code>oauth_state_*</code>, <code>drive_state</code>, <code>drive_back</code>: proteggono il collegamento di un account (anti-CSRF) e ti riportano alla pagina giusta; durata 10 minuti.</li>
+</ul>
+<p>Non usiamo cookie di analisi, profilazione o pubblicità, per questo non mostriamo un banner di consenso. Solo quando scegli tu di usare le funzioni di Google Drive (selettore «Scegli da Google Drive» o anteprima di un video del tuo Drive) il servizio carica componenti di Google, che possono impostare propri cookie secondo l'<a href="https://policies.google.com/technologies/cookies">informativa di Google sui cookie</a>.</p>
 <h2>10. Minori</h2>
 <p>Il servizio è riservato a chi ha almeno 18 anni.</p>
 
