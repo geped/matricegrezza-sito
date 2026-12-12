@@ -19,3 +19,36 @@ b { color:var(--fg); }
 .muted { font-family:"DM Mono",ui-monospace,monospace; color:var(--muted); font-size:13px; }
 a { color:var(--acc); }
 footer { margin-top:60px; padding-top:18px; border-top:1px solid var(--line); font-family:"DM Mono",ui-monospace,monospace; color:var(--muted); font-size:12px; }
+
+/* Matrice Grezza Studio: pagine del servizio */
+a.brand { text-decoration:none; color:inherit; }
+nav { display:flex; flex-wrap:wrap; gap:6px 18px; }
+nav a { margin-right:0; }
+.hero { margin:10px 0 30px; }
+.lead { font-size:19px; color:var(--fg); }
+.cta { display:flex; flex-wrap:wrap; gap:12px; margin:22px 0 6px; }
+.btn { display:inline-block; padding:11px 18px; border-radius:8px; background:var(--acc); color:var(--bg); font-family:"DM Mono",ui-monospace,monospace; font-size:14px; text-decoration:none; border:1px solid var(--acc); }
+.btn:hover { background:#b7dccb; }
+.btn-ghost { background:transparent; color:var(--acc); }
+.btn-ghost:hover { background:var(--bg2); }
+h3 { font-family:"Gloock",Georgia,serif; font-weight:400; font-size:19px; margin:0 0 6px; color:var(--fg); }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+.card { background:var(--bg2); border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
+.card p { margin:0; font-size:15px; }
+.steps li { margin-bottom:10px; }
+.perm { width:100%; border-collapse:collapse; font-size:14px; }
+.perm th, .perm td { text-align:left; vertical-align:top; padding:9px 8px; border-bottom:1px solid var(--line); }
+.perm th { font-family:"DM Mono",ui-monospace,monospace; font-weight:400; color:var(--muted); font-size:12px; }
+.perm td:nth-child(2) { font-family:"DM Mono",ui-monospace,monospace; font-size:12px; color:var(--acc); word-break:break-word; }
+footer p { color:var(--muted); margin:6px 0; }
+@media (max-width:560px) {
+  body { font-size:16px; }
+  main { padding:28px 16px 60px; }
+  h1 { font-size:31px; }
+  .wordmark { font-size:24px; }
+  header img { width:54px; height:54px; }
+  .perm, .perm tbody, .perm tr, .perm td { display:block; width:100%; }
+  .perm thead { display:none; }
+  .perm tr { border-bottom:1px solid var(--line); padding:8px 0; }
+  .perm td { border:0; padding:3px 0; }
+}
