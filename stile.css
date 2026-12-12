@@ -1,0 +1,21 @@
+/* Identità Matrice Grezza: logo 4C «Lapidaria», Gloock (scritta) + DM Mono (handle, etichette). */
+@font-face { font-family:"Gloock"; src:url("/font/Gloock-Regular.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"DM Mono"; src:url("/font/DMMono-Regular.ttf") format("truetype"); font-display:swap; }
+:root { --bg:#0F2A24; --bg2:#14332c; --fg:#EAF1EE; --text:#cfdcd6; --muted:#8fb3a4; --acc:#9CC9B6; --line:#21443b; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+main { max-width:760px; margin:0 auto; padding:44px 22px 80px; }
+header { display:flex; align-items:center; gap:16px; margin-bottom:26px; text-decoration:none; color:inherit; }
+header img { width:68px; height:68px; }
+.wordmark { font-family:"Gloock",Georgia,serif; font-size:30px; line-height:1.02; color:var(--fg); }
+.handle { font-family:"DM Mono",ui-monospace,monospace; font-size:13px; color:var(--acc); letter-spacing:.06em; margin-top:4px; }
+nav { font-family:"DM Mono",ui-monospace,monospace; font-size:13px; padding:12px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); margin-bottom:36px; }
+nav a { color:var(--muted); margin-right:18px; text-decoration:none; }
+nav a:hover, nav a[aria-current] { color:var(--acc); }
+h1 { font-family:"Gloock",Georgia,serif; font-weight:400; font-size:40px; line-height:1.12; margin:0 0 10px; }
+h2 { font-family:"Gloock",Georgia,serif; font-weight:400; font-size:23px; margin:36px 0 8px; }
+p, li { color:var(--text); }
+b { color:var(--fg); }
+.muted { font-family:"DM Mono",ui-monospace,monospace; color:var(--muted); font-size:13px; }
+a { color:var(--acc); }
+footer { margin-top:60px; padding-top:18px; border-top:1px solid var(--line); font-family:"DM Mono",ui-monospace,monospace; color:var(--muted); font-size:12px; }

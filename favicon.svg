@@ -1,0 +1,29 @@
+<svg style="background:#0F2A24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#9CC9B6">
+  <polygon points="19,21 43,7 34,31"/>
+  <polygon points="43,7 71,12 64,28 34,31" fill-opacity="0.78"/>
+  <polygon points="71,12 91,32 77,50 64,28" fill-opacity="0.9"/>
+  <polygon points="91,32 94,61 77,50" fill-opacity="0.64"/>
+  <polygon points="94,61 78,88 63,73 77,50" fill-opacity="0.84"/>
+  <polygon points="78,88 46,94 35,72 63,73" fill-opacity="0.58"/>
+  <polygon points="46,94 16,81 35,72" fill-opacity="0.72"/>
+  <polygon points="16,81 6,49 24,50 35,72" fill-opacity="0.92"/>
+  <polygon points="6,49 19,21 34,31 24,50" fill-opacity="0.68"/>
+  <polygon points="34,31 64,28 77,50 63,73 35,72 24,50"/>
+  <line x1="19" y1="21" x2="34" y2="31" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="43" y1="7" x2="34" y2="31" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="71" y1="12" x2="64" y2="28" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="91" y1="32" x2="77" y2="50" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="94" y1="61" x2="77" y2="50" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="78" y1="88" x2="63" y2="73" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="46" y1="94" x2="35" y2="72" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="16" y1="81" x2="35" y2="72" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="6" y1="49" x2="24" y2="50" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="34" y1="31" x2="64" y2="28" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="64" y1="28" x2="77" y2="50" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="77" y1="50" x2="63" y2="73" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="63" y1="73" x2="35" y2="72" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="35" y1="72" x2="24" y2="50" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <line x1="24" y1="50" x2="34" y2="31" stroke="#0F2A24" stroke-width="0.5" stroke-linecap="round"/>
+  <path transform="translate(18.150 62.500) scale(0.03600 -0.03600)" d="M411 -14 131 628 84 102Q80 62 107.0 37.0Q134 12 173 10V0H-27V10Q11 12 37.0 38.0Q63 64 67 103L117 656Q98 695 69.5 717.5Q41 740 -4 740V750H236L480 185L724 750H911V740Q879 740 857.0 721.0Q835 702 837 669L888 77Q893 43 920.5 26.0Q948 9 975 9V0H665V9Q682 9 700.0 17.0Q718 25 729.5 40.0Q741 55 738 75L689 627Z" fill="#0F2A24"/>
+  <path transform="translate(53.150 62.500) scale(0.03600 -0.03600)" d="M471 -14Q338 -14 240.5 34.0Q143 82 90.0 170.0Q37 258 37 377Q37 493 90.0 580.0Q143 667 238.5 715.5Q334 764 462 764Q501 764 526.5 761.5Q552 759 572.0 756.0Q592 753 616.5 750.5Q641 748 678 748L708 548H698Q680 643 617.5 697.0Q555 751 462 751Q405 751 358.0 724.0Q311 697 278 649Q245 600 226.5 531.0Q208 462 208 378Q208 293 225.5 223.5Q243 154 274 105Q306 56 350.5 29.0Q395 2 450 2Q491 2 528.5 16.0Q566 30 586 51V306Q586 342 564.0 364.0Q542 386 506 386H503V396H825V386H821Q785 386 763.0 364.0Q741 342 741 306V51Q721 31 677.5 16.5Q634 2 579.5 -6.0Q525 -14 471 -14Z" fill="#0F2A24"/>
+</svg>
