@@ -52,3 +52,6 @@ footer p { color:var(--muted); margin:6px 0; }
   .perm tr { border-bottom:1px solid var(--line); padding:8px 0; }
   .perm td { border:0; padding:3px 0; }
 }
+
+/* Link alla lingua alternativa (IT/EN) nel menu */
+nav a.lang { border:1px solid currentColor; border-radius:999px; padding:1px 10px; font-size:.85em; }

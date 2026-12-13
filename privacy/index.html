@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Informativa privacy · Matrice Grezza Studio</title><meta name="description" content="Informativa sulla privacy di Matrice Grezza Studio.">
+<link rel="alternate" hreflang="it" href="https://matricegrezza.it/privacy/"><link rel="alternate" hreflang="en" href="https://matricegrezza.it/en/privacy/"><link rel="alternate" hreflang="x-default" href="https://matricegrezza.it/en/privacy/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/stile.css"></head>
 <body><main>
 <a href="/" class="brand"><header><img src="/logo.svg" alt="Logo Matrice Grezza Studio"><div><div class="wordmark">Matrice Grezza<br>Studio</div><div class="handle">pianifica · pubblica · misura</div></div></header></a>
-<nav aria-label="Pagine del sito"><a href="/">Home</a><a href="/#come-funziona">Come funziona</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/termini/">Termini</a><a href="/eliminazione-dati/">Eliminazione dati</a><a href="/redazione/">La redazione</a></nav>
+<nav aria-label="Pagine del sito"><a href="/">Home</a><a href="/#come-funziona">Come funziona</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/termini/">Termini</a><a href="/eliminazione-dati/">Eliminazione dati</a><a href="/redazione/">La redazione</a><a href="/en/privacy/" hreflang="en" lang="en" class="lang">English</a></nav>
 
 <h1>Informativa sulla privacy</h1>
-<p class="muted">Ultimo aggiornamento: 12 dicembre 2026</p>
+<p class="muted">Ultimo aggiornamento: 13 dicembre 2026 · <a href="/en/privacy/" hreflang="en">English version</a></p>
 <p>Questa informativa spiega come il servizio <b>Matrice Grezza Studio</b> (l'applicazione web su <a href="https://app.matricegrezza.it">app.matricegrezza.it</a>, «il servizio») e il sito matricegrezza.it trattano i dati personali, ai sensi del Regolamento UE 2016/679 («GDPR»).</p>
 
 <h2>1. Titolare del trattamento</h2>
@@ -16,11 +17,12 @@
 <h2>2. Quali dati trattiamo</h2>
 <ul>
 <li><b>Dati dell'account</b>: indirizzo email, eventuale messaggio lasciato con la richiesta di accesso, password (conservata solo come hash scrypt, mai in chiaro), data di richiesta, approvazione e ultimo accesso.</li>
+<li><b>Profili</b>: nome e colore delle aree di lavoro che crei (fino a tre) e quale account collegato si trova in ciascuna.</li>
 <li><b>Account collegati</b> (TikTok, YouTube, Facebook): identificativo e nome pubblico del profilo, del canale o della Pagina; permessi concessi; token di accesso e di rinnovo rilasciati dalla piattaforma, conservati cifrati.</li>
-<li><b>Google Drive</b>: email dell'account Google collegato, token cifrati, identificativo della cartella creata dal servizio e degli specifici file che scegli o carichi (nome, tipo, dimensioni, durata). Il servizio non accede agli altri file del tuo Drive.</li>
+<li><b>Google Drive</b>: email dell'account Google collegato, token cifrati, identificativo della cartella creata dal servizio e degli specifici file che carichi tramite il servizio (nome, tipo, dimensioni, durata). Per i video aggiunti con un link pubblico di Drive, solo l'identificativo del file e le sue proprietà di base. Il servizio non accede agli altri file del tuo Drive.</li>
 <li><b>Contenuti che prepari</b>: titoli, descrizioni, hashtag, tag, primo commento, impostazioni per piattaforma, date di pubblicazione, template e gruppi di hashtag.</li>
 <li><b>Esiti e statistiche</b>: identificativi e link dei video pubblicati tramite il servizio e loro statistiche aggregate (visualizzazioni, mi piace, commenti, condivisioni, tempo di visione, ritenzione) fornite dalle API delle piattaforme o inserite da te.</li>
-<li><b>Dati tecnici</b>: indirizzo IP e user agent nei log del fornitore di hosting e nei contatori anti-abuso (tentativi di accesso), un cookie tecnico di sessione.</li>
+<li><b>Dati tecnici</b>: indirizzo IP e user agent nei log del fornitore di hosting e nei contatori anti-abuso (tentativi di accesso); cookie tecnici (vedi punto 9).</li>
 </ul>
 <p>Il servizio <b>non</b> legge messaggi privati, elenchi di follower, dati di altri utenti delle piattaforme o il contenuto dei video oltre a quanto serve per inviarli alla piattaforma che hai scelto.</p>
 
@@ -53,23 +55,26 @@
 <h2>7. Per quanto tempo</h2>
 <ul>
 <li>Account, contenuti e statistiche: finché l'account è attivo. Eliminando l'account vengono cancellati subito dal database; possono restare per al massimo 30 giorni nei backup tecnici del fornitore del database.</li>
-<li>Token di una piattaforma: fino allo scollegamento dell'account o alla revoca dalla piattaforma.</li>
+<li>Eliminando un profilo si cancellano subito i suoi video non pubblicati, template, gruppi di hashtag e statistiche.</li>
+<li>Token di una piattaforma: fino a quando l'account viene tolto dal suo profilo, scollegato o revocato dalla piattaforma.</li>
 <li>Richieste di accesso non approvate: cancellate entro 90 giorni.</li>
 <li>Log tecnici del fornitore di hosting: secondo i tempi del fornitore (di norma pochi giorni).</li>
 </ul>
 <p>I video restano nel tuo Google Drive e sulle piattaforme dove li hai pubblicati: gestirli lì spetta a te.</p>
 
 <h2>8. Sicurezza</h2>
-<p>Connessioni cifrate HTTPS; token cifrati con AES-256-GCM e chiave conservata separatamente dal database; password con hash scrypt; cookie di sessione httpOnly; limiti ai tentativi di accesso; separazione rigorosa dei dati tra utenti.</p>
+<p>Connessioni cifrate HTTPS; token cifrati con AES-256-GCM e chiave conservata separatamente dal database; password con hash scrypt; cookie di sessione httpOnly; limiti ai tentativi di accesso; separazione rigorosa dei dati tra utenti e tra profili.</p>
 
 <h2>9. Cookie</h2>
 <p>Il sito matricegrezza.it non usa cookie e non carica risorse da terzi: anche i caratteri tipografici sono serviti dal nostro sito, non da Google Fonts.</p>
 <p>Il servizio usa solo <b>cookie tecnici</b>, necessari a fornire ciò che chiedi, per i quali non serve il consenso (art. 122 Codice privacy; Linee guida del Garante del 10 giugno 2021):</p>
 <ul>
 <li><code>mgs_session</code>: ti tiene connesso; durata 30 giorni o fino all'uscita;</li>
-<li><code>oauth_state_*</code>, <code>drive_state</code>, <code>drive_back</code>: proteggono il collegamento di un account (anti-CSRF) e ti riportano alla pagina giusta; durata 10 minuti.</li>
+<li><code>mgs_profile</code>: ricorda il profilo attivo; durata 1 anno;</li>
+<li><code>mgs_lang</code>: ricorda la lingua scelta (italiano o inglese); durata 1 anno;</li>
+<li><code>oauth_state_*</code>, <code>oauth_profile_*</code>, <code>drive_state</code>, <code>drive_back</code>: proteggono il collegamento di un account (anti-CSRF), ricordano in quale profilo va e ti riportano alla pagina giusta; durata 10 minuti.</li>
 </ul>
-<p>Non usiamo cookie di analisi, profilazione o pubblicità, per questo non mostriamo un banner di consenso. Solo quando scegli tu di usare le funzioni di Google Drive (selettore «Scegli da Google Drive» o anteprima di un video del tuo Drive) il servizio carica componenti di Google, che possono impostare propri cookie secondo l'<a href="https://policies.google.com/technologies/cookies">informativa di Google sui cookie</a>.</p>
+<p>Non usiamo cookie di analisi, profilazione o pubblicità, per questo non mostriamo un banner di consenso. Solo quando apri l'anteprima di un video che si trova nel tuo Google Drive il servizio carica un componente di Google, che possono impostare propri cookie secondo l'<a href="https://policies.google.com/technologies/cookies">informativa di Google sui cookie</a>.</p>
 <h2>10. Minori</h2>
 <p>Il servizio è riservato a chi ha almeno 18 anni.</p>
 

@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Matrice Grezza Studio · pianifica e pubblica video verticali</title><meta name="description" content="Matrice Grezza Studio: pianifica e pubblica i tuoi video verticali su TikTok, YouTube Shorts e Facebook Reels. Beta gratuita.">
+<link rel="alternate" hreflang="it" href="https://matricegrezza.it/"><link rel="alternate" hreflang="en" href="https://matricegrezza.it/en/"><link rel="alternate" hreflang="x-default" href="https://matricegrezza.it/en/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/stile.css"></head>
 <body><main>
 <a href="/" class="brand"><header><img src="/logo.svg" alt="Logo Matrice Grezza Studio"><div><div class="wordmark">Matrice Grezza<br>Studio</div><div class="handle">pianifica · pubblica · misura</div></div></header></a>
-<nav aria-label="Pagine del sito"><a href="/" aria-current="page">Home</a><a href="/#come-funziona">Come funziona</a><a href="/privacy/">Privacy</a><a href="/termini/">Termini</a><a href="/eliminazione-dati/">Eliminazione dati</a><a href="/redazione/">La redazione</a></nav>
+<nav aria-label="Pagine del sito"><a href="/" aria-current="page">Home</a><a href="/#come-funziona">Come funziona</a><a href="/privacy/">Privacy</a><a href="/termini/">Termini</a><a href="/eliminazione-dati/">Eliminazione dati</a><a href="/redazione/">La redazione</a><a href="/en/" hreflang="en" lang="en" class="lang">English</a></nav>
 
 <section class="hero">
 <h1>Programma i tuoi video verticali una volta. Pubblicali ovunque all'ora giusta.</h1>
@@ -18,6 +19,7 @@
 <div class="card"><h3>Calendario</h3><p>Vista settimanale e lista dei tuoi video: trascini una card per spostare l'uscita, doppio clic su uno spazio vuoto per crearne uno nuovo.</p></div>
 <div class="card"><h3>Un solo composer</h3><p>Titolo, descrizione, hashtag e copertina si scrivono una volta; per ogni piattaforma puoi cambiare testi e opzioni. I controlli di ogni piattaforma girano mentre scrivi.</p></div>
 <div class="card"><h3>Pubblicazione dai tuoi account</h3><p>Colleghi i tuoi account con il login ufficiale di ogni piattaforma. Il video esce sul <b>tuo</b> profilo, con le impostazioni che scegli tu a ogni post.</p></div>
+<div class="card"><h3>Profili</h3><p>Fino a tre aree di lavoro separate, ciascuna con calendario, video, template e statistiche propri e al massimo un account per piattaforma: utile per gestire più canali senza mescolarli.</p></div>
 <div class="card"><h3>Statistiche a confronto</h3><p>Visualizzazioni, mi piace, commenti e condivisioni dei tuoi video, anche lo stesso video sulle tre piattaforme fianco a fianco.</p></div>
 </div>
 
@@ -25,7 +27,7 @@
 <ol class="steps">
 <li><b>Richiedi l'accesso</b> con la tua email. Durante la beta ogni richiesta è approvata a mano: ricevi un link per scegliere la password.</li>
 <li><b>Collega i tuoi account</b> TikTok, YouTube e Facebook (Pagina) dalle Impostazioni. Il consenso avviene sul sito ufficiale della piattaforma; puoi revocarlo quando vuoi.</li>
-<li><b>Collega Google Drive</b>: i video restano nel tuo Drive. Scegli un video che hai già oppure caricalo dal computer: va nella cartella «Matrice Grezza Studio» del tuo Drive.</li>
+<li><b>Aggiungi il video</b>: incolla il link di condivisione di Google Drive («Chiunque abbia il link») oppure caricalo dal computer nella cartella «Matrice Grezza Studio» del tuo Drive. I video restano nel tuo Drive.</li>
 <li><b>Prepara il post</b>: testi, copertina e opzioni per piattaforma. Per TikTok scegli tu chi può vedere il video, se consentire commenti, Duetti e Stitch e se dichiarare contenuti commerciali; vedi in anteprima nickname e post.</li>
 <li><b>Pubblica ora o programma</b>. All'ora scelta il servizio carica il video sulle piattaforme. TikTok può impiegare qualche minuto per elaborarlo.</li>
 <li><b>Guarda i risultati</b> nella dashboard Analytics.</li>
@@ -38,7 +40,7 @@
 <tr><td>TikTok</td><td>user.info.basic · video.publish · video.upload · video.list</td><td>mostrare il tuo nickname prima di pubblicare, pubblicare il video sul tuo profilo (o inviarlo come bozza nella tua casella TikTok), leggere le statistiche dei video pubblicati dal servizio</td></tr>
 <tr><td>YouTube</td><td>youtube.upload · youtube.force-ssl · yt-analytics.readonly</td><td>caricare lo Short sul tuo canale, pubblicare il primo commento che hai scritto, leggere le statistiche dei tuoi video</td></tr>
 <tr><td>Facebook (Pagina)</td><td>pages_show_list · business_management · pages_manage_posts · pages_read_engagement · pages_read_user_content · pages_manage_engagement · read_insights</td><td>elencare le Pagine che gestisci (anche quelle in un portfolio business) e scegliere quella su cui pubblicare, pubblicare il Reel, pubblicare e leggere il primo commento, leggere le statistiche del Reel</td></tr>
-<tr><td>Google Drive</td><td>drive.file</td><td>leggere solo i file che scegli tu o che carichi dal servizio, per pubblicarli; nessun accesso al resto del tuo Drive</td></tr>
+<tr><td>Google Drive</td><td>drive.file</td><td>leggere solo i file che carichi tramite il servizio, per pubblicarli; nessun accesso al resto del tuo Drive</td></tr>
 </tbody></table>
 <p>Il servizio non legge messaggi privati, elenchi di follower o dati di altri utenti, e non pubblica nulla che tu non abbia preparato e confermato.</p>
 
@@ -49,7 +51,7 @@
 <ul>
 <li>Le autorizzazioni delle piattaforme sono salvate <b>cifrate</b> (AES-256-GCM); le password con hash scrypt; tutto viaggia in HTTPS.</li>
 <li>I video non vengono copiati sui nostri server: restano nel tuo Google Drive e sono letti solo al momento della pubblicazione.</li>
-<li>Nessuna pubblicità, nessun tracciamento, nessuna vendita di dati. Un solo cookie tecnico per tenerti connesso.</li>
+<li>Nessuna pubblicità, nessun tracciamento, nessuna vendita di dati. Solo cookie tecnici (sessione, lingua, profilo attivo).</li>
 <li>Dalle Impostazioni scarichi una copia dei tuoi dati ed elimini l'account con un clic. Dettagli in <a href="/privacy/">Informativa privacy</a> ed <a href="/eliminazione-dati/">Eliminazione dei dati</a>.</li>
 </ul>
 
