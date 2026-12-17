@@ -36,7 +36,7 @@
 <h2>3. Why we process it and on what legal basis</h2>
 <ul>
 <li>Providing the service you request (account management, profiles, connecting platforms, scheduling, publishing, first comment, statistics): performance of a contract, Art. 6(1)(b) GDPR.</li>
-<li>Evaluating beta access requests and contacting you by email: pre-contractual measures, Art. 6(1)(b).</li>
+<li>Verifying access requests and contacting you by email: pre-contractual measures, Art. 6(1)(b).</li>
 <li>Security, prevention of abuse and fraud, technical logs: legitimate interest, Art. 6(1)(f).</li>
 <li>Compliance with legal obligations or requests from authorities: Art. 6(1)(c).</li>
 </ul>
@@ -51,14 +51,22 @@
 <h3>Data we receive from TikTok</h3>
 <p>When you connect a TikTok account with TikTok Login Kit, the service receives only the data allowed by the permissions you grant, and uses it only for the purposes below:</p>
 <ul>
-<li><b>user.info.basic</b>: your TikTok open ID, display name and avatar, to show which account is connected and to show your nickname and avatar right before you post.</li>
-<li><b>Creator information</b> (requested before every post): your nickname and avatar, the privacy levels you can use, whether comments, Duet and Stitch are turned off in your TikTok settings and the maximum video length, so the composer only offers the options TikTok allows for your account.</li>
+<li><b>user.info.basic</b>: your TikTok open ID and display name, to show which account is connected.</li>
+<li><b>Creator information</b> (requested when you open the composer and again before every post, not stored): your nickname and avatar, shown right before you post, the privacy levels you can use, whether comments, Duet and Stitch are turned off in your TikTok settings and the maximum video length, so the composer only offers the options TikTok allows for your account.</li>
 <li><b>video.publish</b> and <b>video.upload</b>: the service sends to TikTok the video, caption and settings that you prepared and confirmed (direct post to your profile, or a draft sent to your TikTok inbox). TikTok returns a publish ID and the processing status.</li>
-<li><b>video.list</b>: the ID, link and public statistics (views, likes, comments, shares) of the videos posted through the service, shown only to you in the Analytics page.</li>
+<li><b>video.list</b>: to find the public video you posted from a draft we sent to your inbox (or to let you pick it with "Wrong video?"), we read the list of your most recent public videos (ID, title, cover, link, duration, publishing time). This list is shown only to you and is not stored; we keep only the ID, link and public statistics (views, likes, comments, shares) of the video linked to your post, shown only to you in the Analytics page.</li>
 </ul>
-<p>We do not read your followers, messages, other videos or any other TikTok data; we never post without your explicit action in the composer; we do not sell, rent or share TikTok data with third parties and do not use it for advertising or to train AI models. TikTok tokens are stored encrypted. TikTok data is kept while the account is connected: when you remove the TikTok account from its profile or delete your account, the tokens are revoked and deleted, and the related data is deleted as described in <a href="/en/data-deletion/">Data deletion</a>. The <a href="https://www.tiktok.com/legal/privacy-policy-eea">TikTok Privacy Policy</a> and <a href="https://www.tiktok.com/legal/terms-of-service-eea">TikTok Terms of Service</a> also apply. You can revoke access at any time in TikTok: Settings and privacy → Security → Apps and services.</p>
-<h3>Meta</h3>
-<p>For Facebook the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a> applies. Access can also be revoked in Facebook: Settings → Security → Apps and websites.</p>
+<p>We do not read your followers, messages or any other TikTok data; we never post without your explicit action in the composer; we do not sell, rent or share TikTok data with third parties and do not use it for advertising or to train AI models. TikTok tokens are stored encrypted. TikTok data is kept while the account is connected. When you remove the TikTok account from its profile, delete your account or ask us by email, the authorization is revoked and all data received from TikTok is deleted immediately (in any case within 7 calendar days); if you revoke access in TikTok, our automatic daily check deletes it within 30 calendar days. Details: <a href="/en/data-deletion/">Data deletion</a>. The <a href="https://www.tiktok.com/legal/privacy-policy-eea">TikTok Privacy Policy</a> and <a href="https://www.tiktok.com/legal/terms-of-service-eea">TikTok Terms of Service</a> also apply. You can revoke access at any time in TikTok: Settings and privacy → Security → Apps and services.</p>
+<h3>Data we receive from Meta (Facebook Pages)</h3>
+<p>Publishing to Facebook is currently available only to users invited as testers. When you connect Facebook with Facebook Login and choose a Page you manage, the service receives and uses only:</p>
+<ul>
+<li><b>Your Pages</b> (pages_show_list, business_management): the ID and name of the Pages you manage, to let you choose the one to publish to. Pages you do not choose are discarded within 24 hours.</li>
+<li><b>Page access</b> (pages_manage_posts, pages_read_engagement): the Page ID, name and Page access token (stored encrypted), to publish the Reel you prepared and confirmed; Meta returns the Reel ID, from which we build its link.</li>
+<li><b>First comment</b> (pages_manage_engagement, with pages_read_user_content which Meta requires together with it): to post, as your Page, the first comment you wrote under your Reel. We do not read comments.</li>
+<li><b>Statistics</b> (read_insights): plays, average watch time, reactions, comments, shares and the retention curve of the Reels published through the service, shown only to you in the Analytics page.</li>
+<li>Your Facebook user ID for this app, used only to revoke the authorization when you disconnect.</li>
+</ul>
+<p>We do not read your personal profile, friends, messages, other posts or other people's comments; we never post without your explicit action in the composer; we do not sell, rent or share Meta data with third parties and do not use it for advertising or to train AI models. Meta data is kept while the Page is connected. When you remove the Page from its profile, delete your account or ask us by email, the authorization is revoked and all data received from Meta is deleted immediately (in any case within 7 calendar days); if you revoke access in Facebook, our automatic daily check deletes it within 30 calendar days. Details: <a href="/en/data-deletion/">Data deletion</a>. The <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a> also applies. You can revoke access at any time in Facebook: Settings and privacy → Settings → Apps and websites.</p>
 
 <h2>6. Who processes data on our behalf (processors)</h2>
 <ul>
@@ -73,14 +81,14 @@
 <ul>
 <li>Account, profiles, content and statistics: as long as the account is active. When you delete the account they are immediately deleted from the database; they may remain for up to 7 days in the database provider's technical backups.</li>
 <li>Deleting a profile immediately deletes its unpublished videos, templates, hashtag groups and statistics.</li>
-<li>A platform's tokens: until the account is removed from its profile, disconnected or revoked on the platform.</li>
+<li>Data received from a platform (account ID and name, tokens, video IDs and links, statistics): while the account is connected. Deleted immediately when you remove it in the service (in any case within 7 calendar days), and within 30 calendar days after you revoke access on the platform, thanks to an automatic daily check.</li>
 <li>Access requests that are not approved: deleted within 90 days.</li>
 <li>Hosting provider's technical logs: according to the provider's retention (usually a few days).</li>
 </ul>
 <p>Videos stay in your Google Drive and on the platforms where you published them: managing them there is up to you.</p>
 
 <h2>8. Security</h2>
-<p>HTTPS encrypted connections; tokens encrypted with AES-256-GCM with the key kept separately from the database; passwords hashed with scrypt; httpOnly session cookie; limits on sign-in attempts; strict separation of data between users and between profiles.</p>
+<p>HTTPS encrypted connections; tokens encrypted with AES-256-GCM with the key kept separately from the database; passwords hashed with scrypt; httpOnly session cookie; limits on sign-in attempts; strict separation of data between users and between profiles. To report a security vulnerability, write to <a href="mailto:matricegrezza@icloud.com?subject=Security">matricegrezza@icloud.com</a> with the subject "Security": we reply within 72 hours.</p>
 
 <h2>9. Cookies</h2>
 <p>The website matricegrezza.it uses no cookies and loads no third-party resources: even the fonts are served from our own site, not from Google Fonts.</p>
