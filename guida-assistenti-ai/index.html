@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guida agli assistenti AI · Matrice Grezza Studio</title><meta name="description" content="Come collegare un assistente AI a Matrice Grezza Studio con MCP.">
+<link rel="alternate" hreflang="it" href="https://matricegrezza.it/guida-assistenti-ai/"><link rel="alternate" hreflang="en" href="https://matricegrezza.it/en/ai-assistants-guide/"><link rel="alternate" hreflang="x-default" href="https://matricegrezza.it/en/ai-assistants-guide/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/stile.css"></head>
+<body><main>
+<a href="/" class="brand"><header><img src="/logo.svg" alt="Logo Matrice Grezza Studio"><div><div class="wordmark">Matrice Grezza<br>Studio</div><div class="handle">pianifica · pubblica · misura</div></div></header></a>
+<nav aria-label="Pagine del sito"><a href="/">Home</a><a href="/#come-funziona">Come funziona</a><a href="/guida-assistenti-ai/" aria-current="page">Guida AI</a><a href="/privacy/">Privacy</a><a href="/termini/">Termini</a><a href="/eliminazione-dati/">Eliminazione dati</a><a href="/en/ai-assistants-guide/" hreflang="en" lang="en" class="lang">English</a></nav>
+
+<h1>Usa Matrice Grezza Studio con il tuo assistente AI</h1>
+<p class="lead">Puoi chiedere a un assistente di controllare il calendario, leggere le statistiche e preparare bozze. Il collegamento usa <b>MCP</b>, lo standard con cui gli assistenti AI parlano con altri servizi.</p>
+<p class="muted">Serve un account Matrice Grezza Studio · circa 5 minuti</p>
+
+<h2>1. Crea la chiave</h2>
+<ol class="steps">
+<li>Entra nell'<a href="https://app.matricegrezza.it/">app</a> e apri <b>Impostazioni → Assistenti AI</b>.</li>
+<li>Dai un nome alla chiave e scegli il <b>permesso</b> e la durata.</li>
+<li>Premi <b>Crea token</b> e copialo subito: si vede una sola volta.</li>
+</ol>
+<div class="grid">
+<div class="card"><h3>Solo lettura</h3><p>Vede video, calendario e statistiche. Non modifica nulla.</p></div>
+<div class="card"><h3>Bozze</h3><p>In più crea bozze. Non può programmare né pubblicare. È la scelta proposta.</p></div>
+<div class="card"><h3>Pubblicazione</h3><p>In più programma e pubblica sui tuoi social. Solo per un assistente di cui ti fidi.</p></div>
+</div>
+
+<h2>2. Collega l'assistente</h2>
+<p>Indirizzo del server: <code>https://app.matricegrezza.it/api/mcp</code><br>Negli esempi, al posto di <code>IL_TUO_TOKEN</code> metti la tua chiave.</p>
+
+<h3>Claude Code</h3>
+<p>Nel terminale:</p>
+<pre><code>claude mcp add --transport http matrice-grezza https://app.matricegrezza.it/api/mcp \
+  --header "Authorization: Bearer IL_TUO_TOKEN"</code></pre>
+
+<h3>Codex (OpenAI)</h3>
+<p>Aggiungi al file <code>~/.codex/config.toml</code>, salva la chiave nella variabile d'ambiente <code>MG_STUDIO_TOKEN</code> e riavvia Codex.</p>
+<pre><code>[mcp_servers.matrice-grezza]
+url = "https://app.matricegrezza.it/api/mcp"
+bearer_token_env_var = "MG_STUDIO_TOKEN"</code></pre>
+
+<h3>Antigravity (Google)</h3>
+<p>Apri <code>~/.gemini/config/mcp_config.json</code> e aggiungi il server. Il file contiene la chiave: non condividerlo.</p>
+<pre><code>{
+  "mcpServers": {
+    "matrice-grezza": {
+      "serverUrl": "https://app.matricegrezza.it/api/mcp",
+      "headers": { "Authorization": "Bearer IL_TUO_TOKEN" }
+    }
+  }
+}</code></pre>
+
+<h3>Muse (Meta)</h3>
+<p>Collegamento <b>non ancora provato</b>. Usa una chiave di <b>sola lettura</b>, chiedi a Muse di creare un connettore personalizzato con l'indirizzo del server e inserisci la chiave solo nel campo protetto, mai nella chat.</p>
+<p class="muted">ChatGPT sul sito e l'app Gemini non sono ancora supportati.</p>
+
+<h2>3. Cosa chiedere</h2>
+<ul>
+<li>«Quali video ho in programma questa settimana?»</li>
+<li>«Quali sono i giorni liberi nei prossimi 14 giorni?»</li>
+<li>«Come sono andati i video degli ultimi 28 giorni?»</li>
+<li>«Crea una bozza per YouTube da questo link di Drive, con questo titolo.» (permesso Bozze)</li>
+<li>«Programma quella bozza venerdì alle 19.» (permesso Pubblicazione)</li>
+</ul>
+
+<h2>Sicurezza</h2>
+<ul>
+<li>La chiave è come una password: non incollarla nelle chat e non pubblicarla.</li>
+<li>La revochi quando vuoi dalle Impostazioni: smette subito di funzionare.</li>
+<li>Ciò che l'assistente legge (video, testi, statistiche) passa al fornitore dell'assistente, secondo le sue condizioni. Le chiavi dei tuoi account social non vengono mai consegnate.</li>
+<li>Prima di confermare una pubblicazione, controlla titolo, piattaforme e orario.</li>
+</ul>
+
+<h2>Se non funziona</h2>
+<p><b>Errore 401 («invalid token»):</b> la chiave è scaduta, revocata o copiata a metà. Creane una nuova.</p>
+<p><b>Manca il comando per pubblicare:</b> la chiave non ha il permesso Pubblicazione.</p>
+<p><b>Il video non si aggiunge:</b> il link di Drive deve essere condiviso con «Chiunque abbia il link».</p>
+
+<footer>
+<p><a href="/privacy/">Informativa privacy</a> · <a href="/termini/">Termini di servizio</a> · <a href="/eliminazione-dati/">Eliminazione dei dati</a> · <a href="https://app.matricegrezza.it/">Accedi</a></p>
+<p>© 2026 Matrice Grezza Studio · Titolare: Pedro Sanchez · Contatti: <a href="mailto:matricegrezza@icloud.com">matricegrezza@icloud.com</a></p>
+<p>Matrice Grezza Studio è un servizio indipendente: non è affiliato, sponsorizzato o approvato da TikTok, Google/YouTube o Meta. I nomi delle piattaforme sono marchi dei rispettivi titolari.</p>
+</footer>
+</main></body></html>
