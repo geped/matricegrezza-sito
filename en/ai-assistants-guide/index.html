@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI assistants guide · Matrice Grezza Studio</title><meta name="description" content="How to connect an AI assistant to Matrice Grezza Studio with MCP.">
+<link rel="alternate" hreflang="it" href="https://matricegrezza.it/guida-assistenti-ai/"><link rel="alternate" hreflang="en" href="https://matricegrezza.it/en/ai-assistants-guide/"><link rel="alternate" hreflang="x-default" href="https://matricegrezza.it/en/ai-assistants-guide/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/stile.css"></head>
+<body><main>
+<a href="/en/" class="brand"><header><img src="/logo.svg" alt="Matrice Grezza Studio logo"><div><div class="wordmark">Matrice Grezza<br>Studio</div><div class="handle">plan · publish · measure</div></div></header></a>
+<nav aria-label="Site pages"><a href="/en/">Home</a><a href="/en/#how-it-works">How it works</a><a href="/en/ai-assistants-guide/" aria-current="page">AI guide</a><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms</a><a href="/en/data-deletion/">Data deletion</a><a href="/guida-assistenti-ai/" hreflang="it" lang="it" class="lang">Italiano</a></nav>
+
+<h1>Use Matrice Grezza Studio with your AI assistant</h1>
+<p class="lead">You can ask an assistant to check your calendar, read statistics and prepare drafts. The connection uses <b>MCP</b>, the standard AI assistants use to talk to other services.</p>
+<p class="muted">You need a Matrice Grezza Studio account · about 5 minutes</p>
+
+<h2>1. Create the key</h2>
+<ol class="steps">
+<li>Sign in to the <a href="https://app.matricegrezza.it/">app</a> and open <b>Settings → AI assistants</b>.</li>
+<li>Name the key, then choose the <b>permission</b> and how long it lasts.</li>
+<li>Press <b>Create token</b> and copy it right away: it is shown only once.</li>
+</ol>
+<div class="grid">
+<div class="card"><h3>Read only</h3><p>Sees videos, calendar and statistics. Changes nothing.</p></div>
+<div class="card"><h3>Drafts</h3><p>Also creates drafts. It cannot schedule or publish. This is the default.</p></div>
+<div class="card"><h3>Publishing</h3><p>Also schedules and publishes on your social accounts. Only for an assistant you trust.</p></div>
+</div>
+
+<h2>2. Connect the assistant</h2>
+<p>Server address: <code>https://app.matricegrezza.it/api/mcp</code><br>In the examples, replace <code>YOUR_TOKEN</code> with your key.</p>
+
+<h3>Claude Code</h3>
+<p>In the terminal:</p>
+<pre><code>claude mcp add --transport http matrice-grezza https://app.matricegrezza.it/api/mcp \
+  --header "Authorization: Bearer YOUR_TOKEN"</code></pre>
+
+<h3>Codex (OpenAI)</h3>
+<p>Add to <code>~/.codex/config.toml</code>, store the key in the <code>MG_STUDIO_TOKEN</code> environment variable and restart Codex.</p>
+<pre><code>[mcp_servers.matrice-grezza]
+url = "https://app.matricegrezza.it/api/mcp"
+bearer_token_env_var = "MG_STUDIO_TOKEN"</code></pre>
+
+<h3>Antigravity (Google)</h3>
+<p>Open <code>~/.gemini/config/mcp_config.json</code> and add the server. The file contains the key: do not share it.</p>
+<pre><code>{
+  "mcpServers": {
+    "matrice-grezza": {
+      "serverUrl": "https://app.matricegrezza.it/api/mcp",
+      "headers": { "Authorization": "Bearer YOUR_TOKEN" }
+    }
+  }
+}</code></pre>
+
+<h3>Muse (Meta)</h3>
+<p>This connection is <b>not tested yet</b>. Use a <b>Read only</b> key, ask Muse to create a custom connector with the server address and enter the key only in the protected field, never in the chat.</p>
+<p class="muted">ChatGPT on the web and the Gemini app are not supported yet.</p>
+
+<h2>3. What to ask</h2>
+<ul>
+<li>“Which videos are scheduled this week?”</li>
+<li>“Which days are free in the next 14 days?”</li>
+<li>“How did my videos do over the last 28 days?”</li>
+<li>“Create a YouTube draft from this Drive link, with this title.” (Drafts permission)</li>
+<li>“Schedule that draft for Friday at 7 pm.” (Publishing permission)</li>
+</ul>
+
+<h2>Safety</h2>
+<ul>
+<li>The key is like a password: do not paste it into chats or publish it.</li>
+<li>You can revoke it at any time in Settings: it stops working immediately.</li>
+<li>What the assistant reads (videos, texts, statistics) goes to the assistant's provider, under its terms (<a href="/en/privacy/#ai-assistants">privacy</a>). The keys to your social accounts are never handed over.</li>
+<li>Before confirming a publication, check title, platforms and time.</li>
+</ul>
+
+<h2>If something does not work</h2>
+<p><b>401 error or “invalid token”:</b> the key has expired, was revoked or was only partly copied. Create a new one.</p>
+<p><b>There is no publish command:</b> the key does not have the Publishing permission.</p>
+<p><b>The video is not added:</b> the Drive link must be shared with “Anyone with the link”.</p>
+
+<footer>
+<p><a href="/en/privacy/">Privacy Policy</a> · <a href="/en/terms/">Terms of Service</a> · <a href="/en/data-deletion/">Data deletion</a> · <a href="https://app.matricegrezza.it/">Sign in</a></p>
+<p>© 2026 Matrice Grezza Studio · Operated by Pedro Sanchez · Contact: <a href="mailto:matricegrezza@icloud.com">matricegrezza@icloud.com</a></p>
+<p>Matrice Grezza Studio is an independent service: it is not affiliated with, sponsored or endorsed by TikTok, Google/YouTube or Meta. Platform names are trademarks of their respective owners.</p>
+</footer>
+</main></body></html>
